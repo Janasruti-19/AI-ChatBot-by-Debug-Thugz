@@ -1,0 +1,7 @@
+{
+  "name": "Copy of EduBot: College Info System",
+  "description": "An AI-powered virtual assistant for college students to access course details, facilities, and campus information.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
